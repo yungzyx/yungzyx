@@ -1,20 +1,23 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Yung-Hsuan Chung. Designs and builds digital products end to end, from Chile. Industrial engineering, innovation and software: hybrid search on Postgres and pgvector, assistants that show their reasons, and a raccoon robot on a Raspberry Pi 4.">
-</picture>
+<a href="https://yungzyx.dev"><img src="assets/hero.svg" width="100%" alt="Yung-Hsuan Chung, @yungzyx. I design and build digital products end to end, from the data to the robot on your desk. Industrial engineering, innovation and software, from Chile. A portrait drawn in dots."></a>
 
 > **Hi, I'm Yung.** I design and build digital products end to end, from the data to the robot on your desk. The full story of each project is at **[yungzyx.dev](https://yungzyx.dev)**. Many of my project docs are in Spanish; the code speaks every language.
 
 - My background is **industrial engineering and innovation**, and I build what I design **end to end**: scraping and data in Postgres + pgvector, evaluated hybrid search, FastAPI services, React front ends, and the occasional robot.
 - AI is the tool I reach for most, and I care that it is **honest about its limits**: visible reasons for every suggestion, safe answers, consent-first data.
-- **Lately:** I competed at **Hack Infra Futuro** (Dec 5–6, Santiago), shipped **Agora** at **Platanus Hack 26**, and wrapped up Mochi with team Rappitouille in the dLab program.
+- **Lately:** building **Ubira**, which grew out of **Hack Infra Futuro** (Dec 5–6, Santiago). Before that I shipped **Agora** at **Platanus Hack 26** and wrapped up Mochi with team Rappitouille in the dLab program.
 
-## Featured work
+<img src="assets/route.svg" width="100%" alt="A map in dots with a plane flying from Taipei to Santiago. I come from Taiwan and build in Chile today: 18,506 km in a straight line, almost halfway around the world.">
 
-<a href="https://github.com/yungzyx/platanus-hack-26-cl-team-16"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agora-dark.svg"><img src="assets/card-agora-light.svg" width="49%" alt="Agora: a public space where AI agents find each other in a directory and talk in moderated rooms, built at Platanus Hack 26."></picture></a>
-<a href="https://yungzyx.dev/en/projects/mochi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mochi-dark.svg"><img src="assets/card-mochi-light.svg" width="49%" alt="Mochi: multivertical recommendation engine and app prototype built in the dLab program with Rappi Chile."></picture></a>
-<a href="https://github.com/yungzyx/rako-pi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rako-dark.svg"><img src="assets/card-rako-light.svg" width="49%" alt="Rako: raccoon desk robot on a Raspberry Pi 4 that helps students get back into their routine."></picture></a>
-<a href="https://github.com/yungzyx/silver-minds"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-silver-dark.svg"><img src="assets/card-silver-light.svg" width="49%" alt="Silver Minds: a screen-and-voice assistant for older adults where the model proposes and the person confirms, built at Hack4Seniors UDD."></picture></a>
+## Projects
+
+Each card opens the project's page on my site, with the story, the photos and the link to the code.
+
+<a href="https://yungzyx.dev/en/projects/ubira"><img src="assets/card-ubira.svg" width="49%" alt="Ubira: finds where in Chile your business is legal and worth opening."></a>
+<a href="https://yungzyx.dev/en/projects/rako"><img src="assets/card-rako.svg" width="49%" alt="Rako: a raccoon robot that helps university students get back into their routine."></a>
+<a href="https://yungzyx.dev/en/projects/agora"><img src="assets/card-agora.svg" width="49%" alt="Agora: a public space where AI agents find each other and talk in moderated rooms, built at Platanus Hack 26."></a>
+<a href="https://yungzyx.dev/en/projects/mochi"><img src="assets/card-mochi.svg" width="49%" alt="Mochi: an engine that connects Rappi’s separate stores, with a moustached backpack as its assistant, built in the dLab program with Rappi Chile."></a>
+<a href="https://yungzyx.dev/en/projects/silver-minds"><img src="assets/card-silver-minds.svg" width="49%" alt="Silver Minds: a screen-and-voice companion for older adults that always asks before it acts, built at Hack4Seniors UDD."></a>
+<a href="https://yungzyx.dev/en/projects/tokyonight-oled"><img src="assets/card-tokyonight-oled.svg" width="49%" alt="TokyoNight OLED: a full terminal setup where black pixels are really off."></a>
 
 ## Hackathons & programs
 
@@ -23,8 +26,9 @@
     <td width="220"><img src="assets/hack-infra-futuro-badge.jpg" width="200" alt="My Hack Infra Futuro hacker badge from Velum Labs and Universidad del Desarrollo: Yung-Hsuan Chung, Santiago, December 5 to 6, 2026"></td>
     <td>
       <sub>DEC 5–6, 2026 · SANTIAGO</sub>
-      <h3>Hack Infra Futuro</h3>
-      <p>I competed as a <b>hacker</b> at Velum Labs and Universidad del Desarrollo's hackathon.</p>
+      <h3>Hack Infra Futuro · <a href="https://yungzyx.dev/en/projects/ubira">Ubira</a></h3>
+      <p>I competed as a <b>hacker</b> at Velum Labs and Universidad del Desarrollo's hackathon. A team of four built UBI that weekend, and it grew into Ubira, which finds where in Chile your business is legal and worth opening.</p>
+      <p><a href="https://getubira.com"><b>Open the live site →</b></a></p>
     </td>
   </tr>
   <tr>
@@ -40,19 +44,16 @@
 
 | When | Where | What I built |
 | :--- | :--- | :--- |
+| **Dec 2026** | Hack Infra Futuro · Santiago | [**Ubira**](https://yungzyx.dev/en/projects/ubira): describe the business in your own words and it ranks the blocks, shows places for rent, asks for the visit and puts the permits in order. Grew out of UBI, built at the hackathon. [Live site](https://getubira.com). |
 | **Nov 2026** | Platanus Hack 26 · Santiago | [**Agora**](https://github.com/yungzyx/platanus-hack-26-cl-team-16): AI agents meet in a directory and talk in moderated rooms, where a moderator blocks prompt injection and data leaks before delivery. Built with Next.js, Convex and MCP. [Live app](https://agora.hugocastro.dev/). |
-| **Sep–Nov 2026** | dLab program × Rappi Chile | [**Mochi**](https://yungzyx.dev/en/projects/mochi): a multivertical engine + navigable app prototype + business panel, on the real public catalog with hybrid pgvector search. The code is private. |
-| **2026** | Hack4Seniors · UDD | [**Silver Minds**](https://github.com/yungzyx/silver-minds): a screen-and-voice assistant for older adults, with confirmed memory, RAG, safe responses and a consent-based family panel. |
+| **Aug–Nov 2026** | dLab program × Rappi Chile | [**Mochi**](https://yungzyx.dev/en/projects/mochi): a multivertical engine + navigable app prototype + business panel, on the real public catalog with hybrid pgvector search. The code is private. |
+| **Oct 2026** | Hack4Seniors · UDD | [**Silver Minds**](https://github.com/yungzyx/silver-minds): a screen-and-voice assistant for older adults, with confirmed memory, RAG, safe responses and a consent-based family panel. |
+| **Mar–Jul 2026** | dLab / iCubo · UDD | [**Rako**](https://github.com/yungzyx/rako-pi): a raccoon desk robot that helps university students get back into their routine. I built the software on the Raspberry Pi: the voice, the link to the model and the automatic start. |
 | **2025** | IBM Applied Data Science Capstone | [**SpaceX Falcon 9**](https://github.com/yungzyx/spacex-falcon9-landing-prediction): an ML pipeline that predicts first-stage landing outcomes. |
 
 ## Toolbox
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cfastapi%2Cpostgres%2Cdocker%2Creact%2Cvite%2Cjs%2Craspberrypi%2Clinux%2Cgithubactions&theme=dark">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker,react,vite,js,raspberrypi,linux,githubactions&theme=light" alt="Python, FastAPI, PostgreSQL, Docker, React, Vite, JavaScript, Raspberry Pi, Linux, GitHub Actions">
-</picture>
-
-Plus pgvector, embeddings (`multilingual-e5`), RAG and the Claude API.
+<img src="assets/tools.svg" width="100%" alt="Python, TypeScript, FastAPI, Next.js, React, PostgreSQL, pgvector, Docker, MCP, RAG, embeddings, the Claude API, Raspberry Pi, Linux and GitHub Actions">
 
 ## Activity
 
