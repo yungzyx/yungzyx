@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="t d">
 <title id="t">Yung-Hsuan Chung</title>
-<desc id="d">AI and Python developer from Chile. Builds hybrid search on Postgres and pgvector, assistants that show their reasons, and a raccoon robot on a Raspberry Pi 4.</desc>
+<desc id="d">Designs and builds digital products end to end, from Chile. Industrial engineering, innovation and software: hybrid search on Postgres and pgvector, assistants that show their reasons, and a raccoon robot on a Raspberry Pi 4.</desc>
 <style>
 .p{opacity:0}
 @keyframes fade{0%{opacity:1}30%{opacity:1}32%{opacity:0}100%{opacity:0}}
@@ -32,7 +32,7 @@
 
 <text x="48" y="88" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="18" fill="#475569"><tspan fill="#007A4D">❯</tspan> whoami</text>
 <text x="48" y="146" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="46" font-weight="700" fill="#0F172A">Yung-Hsuan Chung</text>
-<text x="48" y="186" font-family="'IBM Plex Sans',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#475569">AI &amp; Python developer · Chile · ships end to end</text>
+<text x="48" y="186" font-family="'IBM Plex Sans',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#475569">Industrial engineering, innovation and software · Chile</text>
 
 <text x="48" y="252" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="20" fill="#007A4D">❯ <tspan fill="#475569">$</tspan></text>
 
