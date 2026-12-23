@@ -1,4 +1,4 @@
-<a href="https://yungzyx.dev"><img src="assets/hero.svg" width="100%" alt="Yung-Hsuan Chung, @yungzyx. I design and build digital products end to end, from the data to the robot on your desk. Industrial engineering, innovation and software, from Chile. A portrait drawn in dots."></a>
+<a href="https://yungzyx.dev"><img src="assets/hero.svg" width="100%" alt="Yung-Hsuan Chung, @yungzyx. I design and build digital products end to end, from the data to the robot on your desk. Industrial engineering, innovation and software, from Chile. A screen of dots shows what I build: search over data, agents that talk, a robot and maps."></a>
 
 > **Hi, I'm Yung.** I design and build digital products end to end, from the data to the robot on your desk. The full story of each project is at **[yungzyx.dev](https://yungzyx.dev)**. Many of my project docs are in Spanish; the code speaks every language.
 
