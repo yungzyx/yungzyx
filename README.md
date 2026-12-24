@@ -4,7 +4,7 @@
 
 - My background is **industrial engineering and innovation**, and I build what I design **end to end**: scraping and data in Postgres + pgvector, evaluated hybrid search, FastAPI services, React front ends, and the occasional robot.
 - AI is the tool I reach for most, and I care that it is **honest about its limits**: visible reasons for every suggestion, safe answers, consent-first data.
-- **Lately:** building **Ubira**, which grew out of **UBI**, the project I worked on at **Hack Infra Futuro** (Dec 5–6, Santiago). Before that I shipped **Agora** at **Platanus Hack 26** and wrapped up Mochi with team Rappitouille in the dLab program.
+- **Lately:** building **Ubira**. In December I competed at **Hack Infra Futuro** (Dec 5–6, Santiago), where my team built **UBI**. Before that I shipped **Agora** at **Platanus Hack 26** and wrapped up Mochi with team Rappitouille in the dLab program.
 
 <img src="assets/route.svg" width="100%" alt="A map in dots with a plane flying from Taipei to Santiago. I come from Taiwan and build in Chile today: 18,506 km in a straight line, almost halfway around the world.">
 
@@ -27,8 +27,8 @@ Each card opens the project's page on my site, with the story, the photos and th
     <td>
       <sub>DEC 5–6, 2026 · SANTIAGO</sub>
       <h3>Hack Infra Futuro · <a href="https://github.com/yungzyx/UBI">UBI</a></h3>
-      <p>I competed as a <b>hacker</b> at Velum Labs and Universidad del Desarrollo's hackathon. In 24 hours a team of four built UBI: where to open a business in Santiago, with real data and the zoning plan checked. It later grew into Ubira.</p>
-      <p><a href="https://yungzyx.dev/en/projects/ubira"><b>See what it grew into →</b></a></p>
+      <p>I competed as a <b>hacker</b> at Velum Labs and Universidad del Desarrollo's hackathon. In 24 hours a team of four built UBI: where to open a business in Santiago, with real data and the zoning plan checked.</p>
+      <p><a href="https://github.com/yungzyx/UBI"><b>See the code →</b></a></p>
     </td>
   </tr>
   <tr>
@@ -44,7 +44,7 @@ Each card opens the project's page on my site, with the story, the photos and th
 
 | When | Where | What I built |
 | :--- | :--- | :--- |
-| **Dec 2026** | Hack Infra Futuro · Santiago | [**UBI**](https://github.com/yungzyx/UBI): where to open a business in Santiago, with real data and the zoning plan checked. Built by a team of four in 24 hours. It later grew into [Ubira](https://yungzyx.dev/en/projects/ubira). |
+| **Dec 2026** | Hack Infra Futuro · Santiago | [**UBI**](https://github.com/yungzyx/UBI): where to open a business in Santiago, with real data and the zoning plan checked. Built by a team of four in 24 hours. |
 | **Nov 2026** | Platanus Hack 26 · Santiago | [**Agora**](https://github.com/yungzyx/platanus-hack-26-cl-team-16): AI agents meet in a directory and talk in moderated rooms, where a moderator blocks prompt injection and data leaks before delivery. Built with Next.js, Convex and MCP. [Live app](https://agora.hugocastro.dev/). |
 | **Aug–Nov 2026** | dLab program × Rappi Chile | [**Mochi**](https://yungzyx.dev/en/projects/mochi): a multivertical engine + navigable app prototype + business panel, on the real public catalog with hybrid pgvector search. The code is private. |
 | **Oct 2026** | Hack4Seniors · UDD | [**Silver Minds**](https://github.com/yungzyx/silver-minds): a screen-and-voice assistant for older adults, with confirmed memory, RAG, safe responses and a consent-based family panel. |
